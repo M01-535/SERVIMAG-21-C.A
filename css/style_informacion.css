@@ -107,3 +107,21 @@ flex-wrap: wrap;
 margin-top: 20px;
 background-color: #A7FFA7;
 }
+
+
+@media (max-width:550px)
+{
+    .menu{
+        max-width: 100%;
+        height: auto;
+    }
+    .menu ul{
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        padding: 0;
+    }
+    .menu a {
+        font-size: 14px;
+    }
+}
