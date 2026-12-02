@@ -124,4 +124,21 @@ background-color: #A7FFA7;
     .menu a {
         font-size: 14px;
     }
+    .subtitulo {
+font-size: 25px;
+}
+
+.texto {
+font-size: 12px;
+}
+
+.fila-superior, .fila-inferior {
+flex-direction: column; 
+}
+
+.izquierda, .derecha {
+max-width: 100%; 
+}
+
+}
 }
