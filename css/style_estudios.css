@@ -5,7 +5,7 @@ border-radius: 10px;
 
 img { 
 object-fit: cover; 
-max-width: 100%;
+max-width: 50%;
 height: auto;
 place-self: center;
 }
@@ -41,9 +41,10 @@ margin: -6px auto -15px auto;
 display: flex;
 align-items: center;
 justify-content: space-around;
-height: 32px;
+height: 36px;
 font-family: 'Verdana';
 font-size: 16px;
+padding: 0;
 }
 
 .menu li {
@@ -53,6 +54,7 @@ display: flex;
 .menu a {
 color: #373533;
 text-decoration: none;
+transition: 300ms all;
 }
 
 .menu a:hover{
@@ -81,7 +83,6 @@ word-break: break-word;
 }
 
 #servicios {
-min-height: 90vh;
 display: grid;
 gap: 20px; 
 justify-content: center;
@@ -94,10 +95,6 @@ align-items: center;
 gap: 15px;
 width: 70%;
 place-self: center;
-}
-
-#dentadura, #torso, #palmas {
-width: 30%;
 }
 
 #producto1 {
