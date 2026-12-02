@@ -126,3 +126,36 @@ background-color: #846EFB;
 #tecnico {
 background-color: #FFDE79;
 }
+
+@media (max-width:550px){
+    .menu{
+        max-width: 100%;
+        height: auto;
+    }
+    .menu ul{
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        padding: 0;
+    }
+    .menu a {
+        font-size: 14px;
+    }
+    .subtitulo{
+        width: 250px;
+        font-size: 24px;
+    }
+    .fila-superior{
+        display: flex;
+        flex-direction: column;
+    }
+    .fila-inferior{
+        display: flex;
+        flex-direction: column;
+        min-height: 700px;
+    }
+
+    .derecha p ,.izquierda p {
+        font-size: 16px;
+    }
+}
