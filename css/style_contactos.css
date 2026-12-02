@@ -60,9 +60,16 @@ color: #373533;
 .menu a:hover{
 color: #572ECD;    
 }
+
+.seccion a{
+display: flex;
+align-items: center;
+justify-content: end;
+}
+
 a img{
-width: 20px;
-height: 20px;
+width: 30px;
+height: 30px;
 margin-right: 8px;
 }
 
