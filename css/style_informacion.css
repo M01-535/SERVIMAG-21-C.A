@@ -32,13 +32,11 @@ max-height: 30px;
 background-color: #FFDE79;
 max-width: 70%;
 height: 36px;
-/*margin: -15px auto -6px auto;*/
-/*mejor... XD*/margin: auto;
+margin: auto;
 }
 
 #menu-footer {
   margin: auto;
-/*margin: -6px auto -15px auto;*/
 }
 
 .menu ul {
@@ -48,7 +46,7 @@ justify-content: space-around;
 height: 32px;
 font-family: 'Verdana';
 font-size: 16px;
-/**/padding: 0;
+padding: 0;
 }
 
 .menu li {
@@ -58,9 +56,9 @@ display: flex;
 .menu a {
 color: #373533;
 text-decoration: none;
-/**/border-radius: 0;
-/**/padding: 6px;
-/**/transition: 300ms all;
+border-radius: 0;
+padding: 6px;
+transition: 300ms all;
 }
 
 .menu a:hover{
@@ -69,11 +67,10 @@ color: #572ECD;
 
 .seccion {
 border: 5px solid #846EFB;
-/*padding: 35px 35px 35px 35px;*/
-/*mejor*/padding: clamp(18px, 4vw, 35px);
+padding: clamp(18px, 4vw, 35px);
 border-radius: 30px;
 background-color: #5D5F5D;
-/**/margin-top: 10px;
+margin-top: 10px;
 }
 
 .subtitulo {
@@ -94,25 +91,20 @@ word-break: break-word;
 display: flex;
 justify-content: center;
 align-items: center;
-/**/flex-wrap: wrap;
-/**/gap: 24px;
-/**/width: 100%;
-/*flex: 1;*/
+flex-wrap: wrap;
+gap: 24px;
+width: 100%;
 }
 
-/*new*/.fila-inferior{
+.fila-inferior{
   margin-top: 16px;
 }
 
-/*new*/.fila-superior img , .fila-inferior img{
+.fila-superior img , .fila-inferior img{
   border-bottom: 3px solid #373533;
 }
 
 .izquierda, .derecha {
-/*display: grid;
-align-items: center;
-margin: 10px;
-max-width: 40%;*/
 display: flex;
 flex-direction: column;
 align-items: center;
@@ -140,6 +132,7 @@ background-color: #FB6E9D;
   max-width: 40%;
   height: auto;
 }
+
 iframe{
   height: 100%;
   width: 100%;
