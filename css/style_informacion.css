@@ -109,8 +109,7 @@ background-color: #A7FFA7;
 }
 
 
-@media (max-width:550px)
-{
+@media (max-width:550px){
     .menu{
         max-width: 100%;
         height: auto;
@@ -124,21 +123,21 @@ background-color: #A7FFA7;
     .menu a {
         font-size: 14px;
     }
-    .subtitulo {
-font-size: 25px;
-}
+    .subtitulo{
+        width: 250px;
+        font-size: 24px;
+    }
+    .fila-superior{
+        display: flex;
+        flex-direction: column;
+    }
+    .fila-inferior{
+        display: flex;
+        flex-direction: column;
+        min-height: 700px;
+    }
 
-.texto {
-font-size: 12px;
-}
-
-.fila-superior, .fila-inferior {
-flex-direction: column; 
-}
-
-.izquierda, .derecha {
-max-width: 100%; 
-}
-
-}
+    .derecha p ,.izquierda p {
+        font-size: 16px;
+    }
 }
