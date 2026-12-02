@@ -42,7 +42,7 @@ margin: -6px auto -15px auto;
 display: flex;
 align-items: center;
 justify-content: space-around;
-height: 32px;
+height: 36px;
 font-family: 'Verdana';
 font-size: 16px;
 padding: 0;
@@ -113,7 +113,7 @@ flex: 1;
 max-width: 100%;
 flex-direction: column;
 flex-wrap: wrap;
-gap: 150px;
+gap: 1px;
 }
 
 #contactos .fila-superior .izquierda a:hover {
