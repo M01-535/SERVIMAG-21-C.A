@@ -55,6 +55,7 @@ display: flex;
 .menu a {
 color: #373533;
 text-decoration: none;
+transition: 300ms all;
 }
 
 .menu a:hover{
@@ -100,8 +101,6 @@ max-width: 40%;
 #inicio {
 max-width: 100%;
 flex-wrap: wrap;
-min-height: 100vh;
-gap: 50px;
 }
 
 #siluetarecepcion{
