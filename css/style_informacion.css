@@ -65,8 +65,6 @@ text-decoration: none;
 
 .menu a:hover{
 color: #572ECD;
-/**/border-bottom: 2px solid #5D5F5D;
-/**/border-top: 2px solid #5D5F5D;
 }
 
 .seccion {
