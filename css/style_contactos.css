@@ -60,6 +60,11 @@ color: #373533;
 .menu a:hover{
 color: #572ECD;    
 }
+a img{
+width: 20px;
+height: 20px;
+margin-right: 8px;
+}
 
 .seccion {
 border: 5px solid #846EFB;
