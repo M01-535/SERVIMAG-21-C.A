@@ -102,7 +102,6 @@ flex: 1;
 max-width: 100%;
 flex-direction: column;
 flex-wrap: wrap;
-min-height: 100vh;
 gap: 50px;
 }
 
