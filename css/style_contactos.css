@@ -5,7 +5,7 @@ border-radius: 10px;
 
 img { 
 object-fit: cover; 
-max-width: 100%;
+max-width: 50%;
 height: auto;
 place-self: center;
 }
@@ -45,6 +45,7 @@ justify-content: space-around;
 height: 32px;
 font-family: 'Verdana';
 font-size: 16px;
+padding: 0;
 }
 
 .menu li {
