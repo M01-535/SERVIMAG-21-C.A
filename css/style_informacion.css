@@ -5,7 +5,7 @@ border-radius: 10px;
 
 img { 
 object-fit: cover; 
-max-width: 50%;
+max-width: 60%;
 height: auto;
 place-self: center;
 }
