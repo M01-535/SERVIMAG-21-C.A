@@ -5,7 +5,7 @@ border-radius: 10px;
 
 img { 
 object-fit: cover; 
-max-width: 50%;
+/*reducion menos 50%*/max-width: 50%;
 height: auto;
 place-self: center;
 }
@@ -29,13 +29,17 @@ max-height: 30px;
 }
 
 .menu {
+
 background-color: #FFDE79;
 max-width: 70%;
-margin: -15px auto -6px auto;
+height: 36px;
+/*no le entendi XD*//*margin: -15px auto -6px auto;*/
+/*mejor... XD*/margin: auto;
 }
 
 #menu-footer {
-margin: -6px auto -15px auto;
+/*margin: -6px auto -15px auto;*/
+margin: auto;
 }
 
 .menu ul {
@@ -45,7 +49,7 @@ justify-content: space-around;
 height: 36px;
 font-family: 'Verdana';
 font-size: 16px;
-padding: 0;
+/* */padding: 0;
 }
 
 .menu li {
@@ -55,28 +59,33 @@ display: flex;
 .menu a {
 text-decoration: none;
 color: #373533;
+/**/border-radius: 0;
+/**/padding: 6px;
+/**/transition: 300ms all;
 }
 
 .menu a:hover{
-color: #572ECD;    
+color: #572ECD;
+/**/border-bottom: 2px solid #5D5F5D;
+/**/border-top: 2px solid #5D5F5D;
 }
 
-.seccion a{
-display: flex;
-align-items: center;
-justify-content: end;
+/*para aliner la img con el texto*/.seccion a{
+    display: flex;
+    align-items: center;
+    justify-content: end;
 }
-
-a img{
-width: 30px;
-height: 30px;
+/* esto es para el logo de las cuentas*/a img{
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
 }
-
 .seccion {
 border: 5px solid #846EFB;
 padding: 0 35px 35px 35px;
 border-radius: 30px;
 background-color: #5D5F5D;
+margin-top: 10px;
 }
 
 .subtitulo {
@@ -105,19 +114,21 @@ display: flex;
 flex-direction: column;
 align-items: center;
 margin: 10px;
-max-width: 40%;
+/* lo hace ver mas pegueño*/ /*max-width: 40%;*/
 flex: 1; 
 }
+
 
 #contactos {
 max-width: 100%;
 flex-direction: column;
 flex-wrap: wrap;
-gap: 1px;
+/*no es nesesario..*//*min-height: 100vh;/*/
+/*gap: 50px;*/
 }
 
 #contactos .fila-superior .izquierda a:hover {
-color: #FFDE79;    
+color: #FFDE79;
 }
 
 #contacto {
@@ -126,4 +137,39 @@ background-color: #846EFB;
 
 #tecnico {
 background-color: #FFDE79;
+}
+@media (max-width:550px)
+{
+    /* correccion de nav*/
+    .menu{
+        max-width: 100%;
+        height: auto;
+    }
+    .menu ul{
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        padding: 0;
+    }
+    .menu a {
+        font-size: 14px;
+    }
+    /*final de la correccion de nav*/
+    .subtitulo{
+        width: 250px;
+        font-size: 24px;
+    }
+    .fila-superior{
+        display: flex;
+        flex-direction: column;
+    }
+    .fila-inferior{
+        display: flex;
+        flex-direction: column;
+        min-height: 700px;
+    }
+
+    .derecha p ,.izquierda p {
+        font-size: 16px;
+    }
 }
